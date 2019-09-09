@@ -75,5 +75,8 @@ Please submit any issues to our issue tracker and it will be dealt with :)
 https://github.com/buds-lab/cozie-examples/issues 
 
 
-Here is a quick checklist
+Here is a quick checklist before submitting an issue
 * Check that bluetooth and internet is on, on your cellphone
+* Check that you are using the latest version of the cozie app
+* Check that your fitbit is up to date
+* If settings are not persisting, then try sync your phone to your fitbit manually 
