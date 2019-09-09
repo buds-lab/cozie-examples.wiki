@@ -1,9 +1,9 @@
 ## Purchasing Fitbits
 
 The cozie app is compatible with fitbit models:
-* Ionic
-* Versa
-* Versa Lite
+* [Ionic](https://www.fitbit.com/ionic)
+* [Versa](https://www.fitbit.com/versa)
+* [Versa Lite](https://www.fitbit.com/versa-lite) - Cheapest and most recommended value for money
 
 https://www.fitbit.com/home
 
