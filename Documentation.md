@@ -3,7 +3,7 @@
 The cozie app is compatible with fitbit models:
 * [Ionic](https://www.fitbit.com/ionic)
 * [Versa](https://www.fitbit.com/versa)
-* [Versa Lite](https://www.fitbit.com/versa-lite) - Most recommended as it is the cheapest, and has full cozie functionality
+* [Versa Lite](https://www.fitbit.com/versa-lite) - recommended as it is the cheapest, and has full cozie functionality
 
 https://www.fitbit.com/home
 
