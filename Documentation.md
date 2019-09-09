@@ -23,11 +23,12 @@ Make sure that bluetooth is on, and your fitbit is close by and connected. Synci
 
 ## Extracting Data
 Data can be extracted via our API
-https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=<YOUR EXPERIMENT ID>&weeks=<NUMBER_OF_WEEKS>&user-id=<USER-ID(OPTIONAL)>
 
-for example. For Experiment-ID = besh, User-ID = Vivid Vervet, and the last 3 weeks of data:
-
-https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3&user-id=Vivid%20Vervet
+URL Key: https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/
+Parameters
+* experiment-id: The name you set in the cozie settings above (required)
+* user-id: The user-id set above (optional, if not included all users are extracted)
+* weeks: Weeks of data (optional, default is 2 weeks)
 
 ### Extracting Data with Python
 
@@ -60,3 +61,10 @@ influx.query(`select * from public.autogen.your-experiment-id`)
 
 .catch( error => response.status(500).json({ error }) );
 ```
+
+### Extracting as a human using a browser
+https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=<YOUR EXPERIMENT ID>&weeks=<NUMBER_OF_WEEKS>&user-id=<USER-ID(OPTIONAL)>
+
+for example. For Experiment-ID = besh, User-ID = Vivid Vervet, and the last 30 weeks of data:
+
+https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=30&user-id=Vivid%20Vervet
