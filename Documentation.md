@@ -23,5 +23,8 @@ Make sure that bluetooth is on, and your fitbit is close by and connected. Synci
 
 ## Extracting Data
 Data can be extracted via our API
+https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=<YOUR EXPERIMENT ID>&weeks=<NUMBER_OF_WEEKS>&user-id=<USER-ID(OPTIONAL)>
+
+for example. For Experiment-ID = besh, User-ID = Vivid Vervet, and the last 3 weeks of data:
 
 https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3&user-id=Vivid%20Vervet
