@@ -39,3 +39,24 @@ response = requests.get('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/
 
 print(response.content)
 ```
+
+### Extracting Data with Bash
+
+```bash
+$ curl https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3
+```
+
+### Extracting Data with Node js
+
+There are multiple methods to access data. You may use `fetch` or `https`
+
+https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+
+```js
+const https = require('https');
+
+influx.query(`select * from public.autogen.your-experiment-id`)
+.then( result => response.status(200).json(result) )
+
+.catch( error => response.status(500).json({ error }) );
+```
