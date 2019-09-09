@@ -1,3 +1,26 @@
-Welcome to the cozie-examples wiki!
+## Purchasing Fitbits
 
-Documentation coming soon... 
+The cozie app is compatible with fitbit models:
+* Ionic
+* Versa
+* Versa Lite
+
+https://www.fitbit.com/home
+
+Set up your Fitbit as per instructions on the device, and pair to your mobile phone.
+
+## Downloading Cozie App
+Click the following link on your cellphone, and let it autodirect towards the fitbit store. 
+https://gam.fitbit.com/gallery/clock/d787c911-ce11-432e-8b68-69da0f3446c8
+
+## Setting Up
+In the clock face configurations set
+* User ID: This is an anonymous-id to identify the user
+* Experiment ID: This is an experiment-id to identify the experiment that your results belong to. You will use this ID to querry the results later
+* Questions: Set the questions that you plan on asking.
+
+Make sure that bluetooth is on, and your fitbit is close by and connected. Syncing the fitbit can ensure that the settings persist from the phone to watch
+
+## Extracting Data
+Data can be extracted via our API
+
