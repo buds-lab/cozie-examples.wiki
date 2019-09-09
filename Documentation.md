@@ -68,3 +68,11 @@ https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-
 for example. For Experiment-ID = besh, User-ID = Vivid Vervet, and the last 30 weeks of data:
 
 https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=30&user-id=Vivid%20Vervet
+
+## Troubleshooting
+Please submit any issues to our issue tracker and it will be dealt with :)
+https://github.com/buds-lab/cozie-examples/issues 
+
+
+Here is a quick checklist
+* Check that bluetooth and internet is on, on your cellphone
