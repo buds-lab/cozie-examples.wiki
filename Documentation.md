@@ -28,3 +28,14 @@ https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-
 for example. For Experiment-ID = besh, User-ID = Vivid Vervet, and the last 3 weeks of data:
 
 https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3&user-id=Vivid%20Vervet
+
+### Extracting Data with Python
+
+```python
+import requests
+
+payload = {'experiment-id': 'besh', 'weeks': '30', 'user-id': 'Vivid Vervet'}
+response = requests.get('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/', params = payload)
+
+print(response.content)
+```
