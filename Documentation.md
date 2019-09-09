@@ -25,6 +25,7 @@ Make sure that bluetooth is on, and your fitbit is close by and connected. Synci
 Data can be extracted via our API
 
 URL Key: https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/
+
 Parameters
 * experiment-id: The name you set in the cozie settings above (required)
 * user-id: The user-id set above (optional, if not included all users are extracted)
