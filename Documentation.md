@@ -55,12 +55,9 @@ There are multiple methods to access data. You may use `fetch` or `https`
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 
 ```js
-const https = require('https');
-
-influx.query(`select * from public.autogen.your-experiment-id`)
-.then( result => response.status(200).json(result) )
-
-.catch( error => response.status(500).json({ error }) );
+fetch('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3')
+.then(function(response) {return response.json()})
+.then(function(myJson) {console.log(JSON.stringify(myJson))});
 ```
 
 ### Extracting as a human using a browser
