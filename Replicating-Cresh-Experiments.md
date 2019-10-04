@@ -1,8 +1,8 @@
-Number of participants: 30
-Number of Fitbits: 15
-Fitbit Model: 14 Versa, 1 Versa-Lite
-Date: October 2019
-Experiment Length: 2 weeks per participant. 2 rounds. 1 month overall
+* Number of participants: 30
+* Number of Fitbits: 15
+* Fitbit Model: 14 Versa, 1 Versa-Lite
+* Date: October 2019
+* Experiment Length: 2 weeks per participant. 2 rounds. 1 month overall
 
 # Setting up fitbits
 
@@ -11,10 +11,10 @@ There are two strategies to set up the fitbits
 #### 1. You set up 15 organisational accounts and hand out the fitbits to the particpants. The participants then sign into the organisational accounts with their personal cellphones on the fitbit app. This is what we did
 
 Pros
-* The watches can be all set up in advance, and all the participant must do is sign into the fitbit app, and then pair
+* The watches can be all set up in advance, and all the participant must do is sign into the fitbit app with the organisational credentials, and then pair
 
 Cons
-* iOS13 was having some issues which Fitbit hadn't solved at the time of the experiment
+* iOS13 was having some issues which Fitbit hadn't solved at the time of the experiment. This may now be solved
 
 
 #### 2. You let the research participant set up the fitbit to their personal account
@@ -23,10 +23,10 @@ Pros:
 * You don't need to set anything up in advance
 
 Cons
-* It can take some time to set up the fitbit (15min with the Versa, and up to an hour with versa-lite). This can take away time from the participants, and if there are issues, you will need to be there the whole time to debug
+* It can take some time to set up the fitbit (15min with the Versa, and up to an hour with versa-lite). This can take away time from the participants, and if there are issues, you will need to be there the whole time to debug. 
 
 
-#### Once this is decided, see the [[Cozie Documentation]]
+#### Once this is decided, see the [[Cozie Documentation]] for setting up cozie, and recommendations on what devices to buy
 
 # Additional Sensor Integration
 
@@ -40,6 +40,15 @@ We recommend using a flexible polymer for the case, and a hard PLA polymer for t
 ### Configuring
 
 We recommend configuring the metatracker with the metabase app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo
+
+### Pros and Cons
+Pros: Reliable when used via the cellphone. The battery lasted about a month when logging just temperature data at 1min intervals
+
+Cons: Very buggy when attempting to automate the data collection and synchronisation. 
+
+## Budslab Strapack
+
+Coming Soon - A custom watch strap for fitbit with integrated environmental sensors
 
 # Additional Localisation Service Integration
 
