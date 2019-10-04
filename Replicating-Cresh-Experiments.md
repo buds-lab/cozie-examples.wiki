@@ -52,7 +52,7 @@ Coming Soon - A custom watch strap for fitbit with integrated environmental sens
 
 # Additional Localisation Service Integration
 
-Fitbit comes with its own GPS. It is however too weak to work effectively indoors. 
+Fitbit comes with its own GPS. It is however too weak to work effectively indoors. High-quality indoor localisation was a requirement for us in order to map feedback to specific rooms, on specific floors. Steerpath was the chosen solution.
 
 ## Steerpath
  We used [Steerpath](https://steerpath.com/) for indoor positioning. 
