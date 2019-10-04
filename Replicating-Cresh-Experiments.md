@@ -28,9 +28,22 @@ Cons
 
 #### Once this is decided, see the [[Cozie Documentation]]
 
-# Localisation
+# Additional Sensor Integration
 
-Fitbit comes with it's own GPS. It is however very weak and often does not work indoors. 
+## Mbient Labs MetaTracker
+We integrated an [mbient lab](https://mbientlab.com/) metatracker into the watch strap through a custom 3d printed case. 
+
+### 3d printed case
+The 3d printed case can be at this link: [3d Print Case](https://a360.co/2LOojR5)
+We recommend using a flexible polymer for the case, and a hard PLA polymer for the lid. 
+
+### Configuring
+
+We recommend configuring the 
+
+# Additional Localisation Service Integration
+
+Fitbit comes with its own GPS. It is however too weak to work effectively indoors. 
 
 ## Steerpath
  We used [Steerpath](https://steerpath.com/) for indoor positioning. 
