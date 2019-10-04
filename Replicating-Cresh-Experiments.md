@@ -30,6 +30,24 @@ Cons
 
 # Localisation
 
+Fitbit comes with it's own GPS. It is however very weak and often does not work indoors. 
+
 ## Steerpath
-The fitbit, while it has GPS, is terrible indoors. We, therefore, used [Steerpath](https://steerpath.com/) for indoor positioning. 
+ We used [Steerpath](https://steerpath.com/) for indoor positioning. 
+
+Cost: Approximately 3000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories)
+
+We then developed an iphone and android application known as Yak, which interfaces with the beacons and submits location data to our cloud database. This location data is then merged with the cozie data via the timestamp, and anonymous user-id
+
+
+## FollowMe
+If Steerpath is too expensive, then
+[Follow Me](https://www.followmee.com/) may be a solution
+
+Follow me is a GPS tracking application for the iphone. As the cellphone GPS is much more powerful than the fitbit GPS, it can be used to get a good indication of what building the occupant may be in. This is a cheap alternative to the more expensive Steerpath solution
+
+
+
+
+
 
