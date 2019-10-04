@@ -39,7 +39,7 @@ We recommend using a flexible polymer for the case, and a hard PLA polymer for t
 
 ### Configuring
 
-We recommend configuring the 
+We recommend configuring the metatracker with the metabase app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo
 
 # Additional Localisation Service Integration
 
