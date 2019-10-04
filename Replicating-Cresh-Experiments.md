@@ -1,3 +1,35 @@
-## Setting up fitbits
+Number of participants: 30
+Number of Fitbits: 15
+Fitbit Model: 14 Versa, 1 Versa-Lite
+Date: October 2019
+Experiment Length: 2 weeks per participant. 2 rounds. 1 month overall
 
-See [[Cozie Documentation]]
+# Setting up fitbits
+
+There are two strategies to set up the fitbits
+
+#### 1. You set up 15 organisational accounts and hand out the fitbits to the particpants. The participants then sign into the organisational accounts with their personal cellphones on the fitbit app. This is what we did
+
+Pros
+* The watches can be all set up in advance, and all the participant must do is sign into the fitbit app, and then pair
+
+Cons
+* iOS13 was having some issues which Fitbit hadn't solved at the time of the experiment
+
+
+#### 2. You let the research participant set up the fitbit to their personal account
+
+Pros:
+* You don't need to set anything up in advance
+
+Cons
+* It can take some time to set up the fitbit (15min with the Versa, and up to an hour with versa-lite). This can take away time from the participants, and if there are issues, you will need to be there the whole time to debug
+
+
+#### Once this is decided, see the [[Cozie Documentation]]
+
+# Localisation
+
+## Steerpath
+The fitbit, while it has GPS, is terrible indoors. We, therefore, used [Steerpath](https://steerpath.com/) for indoor positioning. 
+
