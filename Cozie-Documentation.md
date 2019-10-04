@@ -2,8 +2,8 @@
 
 The cozie app is compatible with fitbit models:
 * [Ionic](https://www.fitbit.com/ionic)
-* [Versa](https://www.fitbit.com/versa)
-* [Versa Lite](https://www.fitbit.com/versa-lite) - recommended as it is the cheapest, and has full cozie functionality
+* [Versa](https://www.fitbit.com/versa) - recommended for speed of set up (approximately 15min)
+* [Versa Lite](https://www.fitbit.com/versa-lite) - recommended as it is the cheapest, and has full cozie functionality. Downside is that it doesn't have integrated wifi, so installation is via bluetooth, which takes approximately 1 hour.
 
 https://www.fitbit.com/home
 
