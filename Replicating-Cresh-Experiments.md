@@ -57,7 +57,7 @@ Fitbit comes with its own GPS. It is however too weak to work effectively indoor
 ## Steerpath
  We used [Steerpath](https://steerpath.com/) for indoor positioning. 
 
-Cost: Approximately 3000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories)
+Cost: Approximately 3000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories 8500 sqm floor area)
 
 We then developed an iphone and android application known as Yak, which interfaces with the beacons and submits location data to our cloud database. This location data is then merged with the cozie data via the timestamp, and anonymous user-id
 
