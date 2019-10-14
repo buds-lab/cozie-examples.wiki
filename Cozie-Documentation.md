@@ -36,7 +36,7 @@ Data can be extracted via our API
 ```python
 import requests
 
-payload = {'experiment-id': 'besh', 'weeks': '30', 'user-id': 'Vivid Vervet'}
+payload = {'experiment-id': 'test', 'weeks': '30', 'user-id': 'Vivid Vervet'}
 response = requests.get('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/', params = payload)
 
 print(response.content)
@@ -45,7 +45,7 @@ print(response.content)
 ### Extracting Data with Bash
 
 ```bash
-$ curl https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3
+$ curl https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=test&weeks=3
 ```
 
 ### Extracting Data with Node js
@@ -55,7 +55,7 @@ There are multiple methods to access data. You may use `fetch` or `https`
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 
 ```js
-fetch('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=3')
+fetch('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=test&weeks=3')
 .then(function(response) {return response.json()})
 .then(function(myJson) {console.log(JSON.stringify(myJson))});
 ```
@@ -63,7 +63,7 @@ fetch('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?expe
 ### Extracting as a human using a browser
 https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=<YOUR EXPERIMENT ID>&weeks=<NUMBER_OF_WEEKS>&user-id=<USER-ID(OPTIONAL)>
 
-for example. For Experiment-ID = besh, User-ID = Vivid Vervet, and the last 30 weeks of data:
+for example. For Experiment-ID = test, User-ID = Vivid Vervet, and the last 30 weeks of data:
 
 https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=30&user-id=Vivid%20Vervet
 
@@ -78,3 +78,8 @@ Here is a quick checklist before submitting an issue
 * Check that you are using the latest version of the cozie app
 * Check that your fitbit is up to date
 * If settings are not persisting, then try sync your phone to your fitbit manually 
+
+Fitbit and some models of phones have issues syncing data. Here is a checklist of steps that have helped us get over this issue
+* Close the fitbit app, open it again and try sync
+* Close all apps including the fitbit app, turn off bluetooth, turn on bluetooth, open fitbit app try sync again
+* Close all apps, turn off bluetooth, clear bluetooth cache is possible, connect to fitbit using the bluetooth menu of your phone (not in the fitbit app), then open the fitbit and sync
