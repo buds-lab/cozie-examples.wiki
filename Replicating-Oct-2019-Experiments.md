@@ -57,16 +57,19 @@ Fitbit comes with its own GPS. It is however too weak to work effectively indoor
 ## Steerpath
  We used [Steerpath](https://steerpath.com/) for indoor positioning. 
 
-Cost: Approximately 3000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories 8500 sqm floor area)
+Cost: Approximately 6000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories 8500 sqm floor area). This cost includes the beacons and the Steerpath backend.
 
-We then developed an iphone and android application known as Yak, which interfaces with the beacons and submits location data to our cloud database. This location data is then merged with the cozie data via the timestamp, and anonymous user-id
+We then developed an iPhone and Android application known as Yak, which interfaces with the beacons and submits location data to our cloud database. This location data is then merged with the cozie data via the timestamp, and anonymous user-id
 
+## Location Integration in Cozie
+If the number of possible locations where the users work is limited, e.g. less than 5 possible locations, then this can easily be integrated as a question on cozie itself. Please post an issue request to request such a question.
+https://github.com/buds-lab/cozie-examples/issues
 
 ## FollowMe
-If Steerpath is too expensive, then
+If Steerpath is too expensive, and multiple possible buildings exist then 
 [Follow Me](https://www.followmee.com/) may be a solution
 
-Follow me is a GPS tracking application for the iphone. As the cellphone GPS is much more powerful than the fitbit GPS, it can be used to get a good indication of what building the occupant may be in. This is a cheap alternative to the more expensive Steerpath solution
+Follow me is a GPS tracking application for smartphones. As the cellphone GPS is much more powerful than the fitbit GPS, it can be used to get a good indication of what building the occupant may be in. This is a cheap alternative to the more expensive Steerpath solution
 
 
 
