@@ -37,7 +37,7 @@ Data can be extracted via our API
 ```python
 import requests
 
-payload = {'experiment-id': 'test', 'weeks': '30', 'user-id': 'Vivid Vervet'}
+payload = {'experiment-id': 'test', 'weeks': '30', 'user-id': 'test05'}
 response = requests.get('https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/', params = payload)
 
 print(response.content)
@@ -66,7 +66,7 @@ https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-
 
 for example. For Experiment-ID = test, User-ID = Vivid Vervet, and the last 30 weeks of data:
 
-https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=30&user-id=Vivid%20Vervet
+https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test/request/?experiment-id=besh&weeks=30&user-id=test05
 
 ## Troubleshooting
 Please submit any issues to our issue tracker and it will be dealt with :)
