@@ -86,3 +86,4 @@ Fitbit and some models of phones have issues syncing data. Here is a checklist o
 * Close the fitbit app, open it again and try sync
 * Close all apps including the fitbit app, turn off bluetooth, turn on bluetooth, open fitbit app try sync again
 * Close all apps, turn off bluetooth, clear bluetooth cache is possible, connect to fitbit using the bluetooth menu of your phone (not in the fitbit app), then open the fitbit and sync
+* Turn fitbit off (settings>about>poweroff), and then turn it on again. Turn phone off and on
