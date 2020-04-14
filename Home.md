@@ -1,1 +1,1 @@
-Wiki home
+Documentation for Cozie has moved [here](https://www.budslab.org/website-dev/docs/home)
